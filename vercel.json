@@ -1,6 +1,11 @@
 {
   "redirects": [
     {
+      "source": "/",
+      "destination": "https://portfolio.yashlabs.in/",
+      "statusCode": 307
+    },
+    {
       "source": "/:path*",
       "destination": "https://portfolio.yashlabs.in/:path*",
       "statusCode": 307
